@@ -1,0 +1,60 @@
+1. B. Kebijakan Pembangunan, K. Kementerian, And K. Ri, “Dalam Angka Tim Penyusun Ski 2023 Dalam Angka Kementerian Kesehatan Republik Indonesia,” 2023.
+
+2. Z. A. Saqib et al., “Physical activity is a medicine for noncommunicable diseases: A survey study regarding the perception of physical activity impact on health wellbeing,” Risk Manag Healthc Policy, vol. 13, pp. 2949–2962, 2020, doi: 10.2147/RMHP.S280339.
+
+3. R. Menhas et al., “Physical inactivity, non-communicable diseases and national fitness plan of China for physical activity,” Risk Manag Healthc Policy, vol. 14, pp. 2319–2331, 2021, doi: 10.2147/RMHP.S258660.
+
+4. A. N. Saleem, N. M. Noori, and F. Ozdamli, “Gamification Applications in E-learning: A Literature Review,” Technology, Knowledge and Learning, vol. 27, no. 1, pp. 139–159, Mar. 2022, doi: 10.1007/s10758-020-09487-x.
+
+5. M. A. W. Putra Rahmadhan, D. I. Sensuse, R. R. Suryono, and Kautsarina, “Trends and Applications of Gamification in E-Commerce: A Systematic Literature Review,” Journal of Information Systems Engineering and Business Intelligence, vol. 9, no. 1, pp. 28–37, Apr. 2023, doi: 10.20473/jisebi.9.1.28-37.
+
+6. Y. Liu and M. Avello, “Status of the research in fitness apps: A bibliometric analysis,” Telematics and Informatics, vol. 57, Mar. 2021, doi: 10.1016/j.tele.2020.101506.
+
+7. R. Mitchell, L. Schuster, and H. S. Jin, “Gamification and the impact of extrinsic motivation on needs satisfaction: Making work fun?,” J Bus Res, vol. 106, pp. 323–330, Jan. 2020, doi: 10.1016/j.jbusres.2018.11.022.
+
+8. A. AlMarshedi, V. Wanick, G. B. Wills, and A. Ranchhod, “Gamification and Behaviour,” 2017, pp. 19–29. doi: 10.1007/978-3-319-45557-0_2.
+
+9. H. Yang and D. Li, “Health management gamification: Understanding the effects of goal difficulty, achievement incentives, and social networks on performance,” Technol Forecast Soc Change, vol. 169, Aug. 2021, doi: 10.1016/j.techfore.2021.120839.
+
+10. H. Auf, J. Dagman, S. Renström, and J. Chaplin, “Gamification and nudging techniques for improving user engagement in mental health and well-being apps,” in Proceedings of the Design Society, Cambridge University Press, 2021, pp. 1647–1656. doi: 10.1017/pds.2021.426.
+
+11. E. Whelan and T. Clohessy, “How the social dimension of fitness apps can enhance and undermine wellbeing: A dual model of passion perspective,” Information Technology and People, vol. 34, no. 1, pp. 68–92, Jan. 2021, doi: 10.1108/ITP-04-2019-0156.
+
+12. C. Arora and M. Razavian, “Ethics of gamification in health and fitness-tracking,” Int J Environ Res Public Health, vol. 18, no. 21, Nov. 2021, doi: 10.3390/ijerph182111052.
+
+13. Z. S. Venter, V. Gundersen, S. L. Scott, and D. N. Barton, “Bias and precision of crowdsourced recreational activity data from Strava,” Landsc Urban Plan, vol. 232, Apr. 2023, doi: 10.1016/j.landurbplan.2023.104686.
+
+14. W. S. Alhalafawy and M. Z. T. Zaki, “The effect of mobile digital content applications based on gamification in the development of psychological well-being,” International Journal of Interactive Mobile Technologies, vol. 13, no. 8, pp. 107–123, 2019, doi: 10.3991/ijim.v13i08.10725.
+
+15. D. Tolks et al., “ONYA-The wellbeing game: How to use gamification to promote wellbeing,” Information (Switzerland), vol. 10, no. 2, 2019, doi: 10.3390/info10020058.
+
+16. D. Johnson, S. Deterding, K. A. Kuhn, A. Staneva, S. Stoyanov, and L. Hides, “Gamification for health and wellbeing: A systematic review of the literature,” Nov. 01, 2016, Elsevier B.V. doi: 10.1016/j.invent.2016.10.002.
+
+17. M. Schmidt-Kraepelin, S. Warsinsky, S. Thiebes, and A. Sunyaev, The Role of Gamification in Health Behavior Change: A Review of Theory-driven Studies. 2020. [Online]. Available: https://hdl.handle.net/10125/63894.
+
+18. J. Hamari and J. Koivisto, “'Working out for likes': An empirical study on social influence in exercise gamification,” Comput Human Behav, vol. 50, pp. 333–347, Sep. 2015, doi: 10.1016/j.chb.2015.04.018.
+
+19. C. Mese And O. Ozgur Dursun, “Effectiveness Of Gamification Elements In Blended Learning Environments,” 2019.
+
+20. V. W. S. Cheng, “Recommendations for Implementing Gamification for Mental Health and Wellbeing,” Front Psychol, vol. 11, Dec. 2020, doi: 10.3389/fpsyg.2020.586379.
+
+21. A. Jarden and A. Roache, “What Is Wellbeing?,” Mar. 01, 2023, MDPI. doi: 10.3390/ijerph20065006.
+
+22. E. Wassell and R. Dodge, “A Multidisciplinary Framework for Measuring and Improving Wellbeing,” International Journal of Sciences: Basic and Applied Research (IJSBAR) International Journal of Sciences: Basic and Applied Research, vol. 21, no. 2, pp. 97–107, 2015, [Online]. Available: http://gssrr.org/index.php?journal=JournalOfBasicAndApplied.
+
+23. L. Gade and H. L. Yeo, “Tools of the Trade,” 2020, pp. 211–234. doi: 10.1007/978-3-030-29470-0_18.
+
+24. K. Lee and I. N. Sener, “Strava Metro data for bicycle monitoring: a literature review,” Transp Rev, vol. 41, no. 1, pp. 27–47, 2021, doi: 10.1080/01441647.2020.1798558.
+
+25. C. P. Lin and A. Bhattacherjee, “Elucidating individual intention to use interactive information technologies: The role of network externalities,” International Journal of Electronic Commerce, vol. 13, no. 1, pp. 85–108, 2008, doi: 10.2753/JEC1086-4415130103.
+
+26. I. Ajzen, “The Theory of Planned Behavior,” 1991.
+
+27. B. Hernandez, T. Montaner, F. J. Sese, and P. Urquizu, “The role of social motivations in e-learning: How do they affect usage and success of ICT interactive tools?,” Comput Human Behav, vol. 27, no. 6, pp. 2224–2232, Nov. 2011, doi: 10.1016/j.chb.2011.07.001.
+
+28. C. L. Hsu and J. C. C. Lin, “Acceptance of blog usage: The roles of technology acceptance, social influence and knowledge sharing motivation,” Information and Management, vol. 45, no. 1, pp. 65–74, Jan. 2008, doi: 10.1016/j.im.2007.11.001.
+
+29. H. F. Lin, “Determinants of successful virtual communities: Contributions from system characteristics and social factors,” Information and Management, vol. 45, no. 8, pp. 522–527, Dec. 2008, doi: 10.1016/j.im.2008.08.002.
+
+30. J. Hamari, J. Koivisto, and S. Motivations, “Social Motivations To Use Gamification: An Empirical Study Of Gamifying Exercise,” 2013. [Online]. Available: http://aisel.aisnet.org/ecis2013_crhttp://aisel.aisnet.org/ecis2013_cr/105.
+
