@@ -1,0 +1,11 @@
+# 3.2 Metode Pengumpulan Data
+
+Metode pengumpulan data dalam penelitian ini berfokus pada kebutuhan konseptual dan teknis sistem. Data yang dikumpulkan bukan berupa data survei pengguna dalam skala besar, melainkan berupa informasi literatur, referensi teknis, dan hasil observasi aplikasi sejenis yang digunakan untuk mendukung proses perancangan aplikasi. Metode ini dipilih karena penelitian diarahkan pada rancang bangun sistem, bukan pada analisis perilaku pengguna secara luas.
+
+Pengumpulan data dilakukan melalui **studi literatur**, yaitu dengan menelaah penelitian terdahulu yang berkaitan dengan motivasi aktivitas fisik, aplikasi lari digital, gamifikasi, multiplayer gamification, sistem berbasis lokasi, territoriality, mekanik perebutan wilayah, PostGIS, dan metode GDLC. Studi literatur ini digunakan untuk membangun dasar teori, menyusun research gap, menentukan posisi penelitian, serta merumuskan kebutuhan sistem. 
+
+Selain studi literatur, penelitian ini juga melakukan **observasi terhadap aplikasi dan sistem yang relevan**, seperti aplikasi lari populer dan sistem berbasis lokasi yang memiliki mekanik wilayah. Observasi ini dilakukan untuk memahami fitur umum aplikasi lari, pola interaksi pengguna, penggunaan peta, tampilan progres, serta peluang pengembangan mekanik yang belum banyak dimanfaatkan. Hasil observasi digunakan sebagai pertimbangan dalam menyusun kebutuhan fungsional dan nonfungsional sistem. 
+
+Pengumpulan data juga mencakup **referensi teknis** mengenai pemrosesan spasial, terutama fungsi-fungsi PostGIS yang relevan untuk membentuk area, menghitung luas, mendeteksi tumpang tindih, dan menyelesaikan konflik klaim wilayah. Referensi teknis ini penting karena penelitian tidak hanya membahas aplikasi dari sisi antarmuka, tetapi juga menjadikan pemrosesan spasial sebagai inti penyelesaian masalah (Mahfud et al., 2026; Papasani & Papasani, 2025).
+
+Berdasarkan proses pengumpulan data tersebut, keluaran yang dihasilkan meliputi kebutuhan sistem, kebutuhan data, rancangan alur aplikasi, rancangan mekanik perebutan wilayah, serta rancangan pengujian fungsional dan spasial. Dengan demikian, metode pengumpulan data dalam penelitian ini diarahkan untuk mendukung proses rancang bangun aplikasi secara konseptual dan teknis.

@@ -1,0 +1,11 @@
+{
+  "workspace:new-tab": [],
+  "termy:open-terminal": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "T"
+    }
+  ]
+}

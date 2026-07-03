@@ -1,0 +1,9 @@
+# Research Gap
+
+Penelitian sebelumnya telah membahas perubahan motivasi aktivitas fisik, pengaruh gamifikasi pada aplikasi olahraga, faktor adopsi dan retensi penggunaan fitness app, serta dampak aplikasi lari seperti Strava terhadap motivasi pengguna. Beberapa studi juga menunjukkan bahwa location-based game mampu membentuk perilaku teritorial dan bahwa territorial control dapat menjadi pendorong keterlibatan yang kuat pada sistem berbasis lokasi.
+
+Namun, kajian-kajian tersebut masih terpisah. Studi tentang aplikasi olahraga umumnya berfokus pada elemen gamifikasi konvensional seperti poin, badge, tantangan, papan peringkat, reward, dan pengakuan sosial. Di sisi lain, studi location-based system seperti Pokémon GO memang membahas territoriality, tetapi tidak diarahkan pada konteks aktivitas lari nyata, kebugaran, maupun pengolahan data GPS pelari untuk klaim wilayah.
+
+Selain itu, penelitian yang membahas aplikasi lari populer seperti Strava cenderung menilai pengaruhnya terhadap kesehatan dan motivasi, bukan merancang mekanik permainan baru yang memanfaatkan karakter spasial dari data lari. Padahal, aktivitas lari secara alami menghasilkan data berbasis lokasi seperti rute, titik lintasan, area, dan potensi overlap wilayah yang dapat diproses lebih lanjut.
+
+Celah penelitian yang diambil dalam skripsi ini adalah merancang dan membangun aplikasi gamifikasi aktivitas lari berbasis mobile yang memanfaatkan data GPS pengguna menjadi mekanik territory conquest. Untuk mewujudkan hal itu, penelitian ini mengarah pada implementasi algoritma spasial berbasis PostGIS untuk pembentukan area klaim, perhitungan luas wilayah, deteksi tumpang tindih, dan resolusi konflik wilayah antar pengguna. Dengan demikian, penelitian ini menjembatani kajian gamifikasi olahraga, location-based interaction, dan pemrosesan spasial ke dalam satu sistem yang lebih kontekstual terhadap aktivitas lari.
