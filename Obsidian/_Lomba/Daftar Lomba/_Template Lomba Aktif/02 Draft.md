@@ -1,0 +1,36 @@
+# Draft
+
+## Draft Utama
+
+-
+
+## Struktur Saran
+
+### 1. Latar Belakang
+
+-
+
+### 2. Permasalahan
+
+-
+
+### 3. Solusi yang Ditawarkan
+
+-
+
+### 4. Target Pengguna / Penerima Manfaat
+
+-
+
+### 5. Cara Implementasi
+
+-
+
+### 6. Dampak dan Keunggulan
+
+-
+
+### 7. Penutup
+
+-
+
